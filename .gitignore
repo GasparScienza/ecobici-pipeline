@@ -1,0 +1,17 @@
+# Entorno virtual
+.venv/
+
+# Archivos generados por Python
+__pycache__/
+*.pyc
+
+# Archivos del sistema
+.DS_Store
+
+# Datos de entrada y capas intermedias (se regeneran con el pipeline)
+data/raw/
+data/bronze/
+data/silver/
+
+# Tablas de gold (los reportes CSV sí se entregan)
+data/gold/*.parquet

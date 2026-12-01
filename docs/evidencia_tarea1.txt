@@ -1,0 +1,63 @@
+======================================================================
+ARCHIVO: recorridos-realizados-2016.zip
+  Archivos dentro del ZIP: ['recorridos-realizados-2016.csv']
+  Primera línea cruda: periodo,genero_usuario,fecha_origen_recorrido,id_estacion_origen,nombre_estacion_origen,long_estacion_origen,lat_estacion_origen,domicilio_estacion_origen,duracion_recorrido,fecha_destino_recorrido,id_estacion_destino,nombre_estacion_destino,long_estacion_destino,lat_estacion_destino,domicilio_estac
+  Separador detectado: ','
+  Columnas: ['periodo', 'genero_usuario', 'fecha_origen_recorrido', 'id_estacion_origen', 'nombre_estacion_origen', 'long_estacion_origen', 'lat_estacion_origen', 'domicilio_estacion_origen', 'duracion_recorrido', 'fecha_destino_recorrido', 'id_estacion_destino', 'nombre_estacion_destino', 'long_estacion_destino', 'lat_estacion_destino', 'domicilio_estacion_destino']
+  periodo genero_usuario fecha_origen_recorrido id_estacion_origen nombre_estacion_origen long_estacion_origen lat_estacion_origen                             domicilio_estacion_origen         duracion_recorrido fecha_destino_recorrido id_estacion_destino nombre_estacion_destino long_estacion_destino lat_estacion_destino                            domicilio_estacion_destino
+0    2016              M    2016-01-01 02:21:41                 11             Tribunales  -58.385021610721594   -34.6013128134582                                            Tribunales  0 days 00:16:29.000000000     2016-01-01 02:48:05                   5            Plaza Italia   -58.420997041077996    -34.5801273443074                          Av. Santa Fe y Av. Sarmiento
+1    2016              M    2016-01-01 08:38:19                 28            Plaza Boedo  -58.412398197949294   -34.6228502511336  Carlos Calvo entre Virrey Liniers y Sánchez de Loria  0 days 00:55:26.000000000     2016-01-01 09:36:12                  28             Plaza Boedo   -58.412398197949294    -34.6228502511336  Carlos Calvo entre Virrey Liniers y Sánchez de Loria
+2    2016              M    2016-01-01 15:01:07                 28            Plaza Boedo  -58.412398197949294   -34.6228502511336  Carlos Calvo entre Virrey Liniers y Sánchez de Loria  0 days 00:40:27.000000000     2016-01-01 16:04:15                  30                    Peña     -58.3973783649902    -34.5903936115174                                      Azcuénaga y Peña
+  Total de filas: 596807
+======================================================================
+ARCHIVO: recorridos-realizados-2019.zip
+  Archivos dentro del ZIP: ['trips_2019.csv']
+  Primera línea cruda: "","Id_recorrido","duracion_recorrido","fecha_origen_recorrido","id_estacion_origen","nombre_estacion_origen","direccion_estacion_origen","long_estacion_origen","lat_estacion_origen","fecha_destino_recorrido","id_estacion_destino","nombre_estacion_destino","direccion_estacion_destino","long_estacion
+  Separador detectado: ','
+  Columnas: ['Unnamed: 0', 'Id_recorrido', 'duracion_recorrido', 'fecha_origen_recorrido', 'id_estacion_origen', 'nombre_estacion_origen', 'direccion_estacion_origen', 'long_estacion_origen', 'lat_estacion_origen', 'fecha_destino_recorrido', 'id_estacion_destino', 'nombre_estacion_destino', 'direccion_estacion_destino', 'long_estacion_destino', 'lat_estacion_destino', 'id_usuario', 'modelo_bicicleta', 'género']
+  Unnamed: 0   Id_recorrido duracion_recorrido fecha_origen_recorrido id_estacion_origen    nombre_estacion_origen                   direccion_estacion_origen long_estacion_origen lat_estacion_origen fecha_destino_recorrido id_estacion_destino nombre_estacion_destino  direccion_estacion_destino long_estacion_destino     lat_estacion_destino      id_usuario modelo_bicicleta género
+0          1  9379BAEcobici                239    2019-02-27 19:44:42         5BAEcobici        005 - Plaza Italia                          Av. Sarmiento 2601          -58.4209542         -34.5805497     2019-02-27 19:48:41          5BAEcobici      005 - Plaza Italia          Av. Sarmiento 2601           -34.5805497  -34.5805497,-58.4209542   6243BAEcobici           ICONIC  OTHER
+1          2  7441BAEcobici              2,814    2019-02-27 14:35:58         6BAEcobici       006 - Parque Lezama                  Avenida Martin Garcia, 295           -58.369758          -34.628526     2019-02-27 15:22:52          6BAEcobici     006 - Parque Lezama  Avenida Martin Garcia, 295            -34.628526    -34.628526,-58.369758  11140BAEcobici           ICONIC   MALE
+2          3  6828BAEcobici                298    2019-02-27 11:51:40        73BAEcobici  073 - Ruy Díaz de Guzmán  Avenida Martin Garcia y Ruy Díaz de Guzmán          -58.3718235         -34.6306814     2019-02-27 11:56:38          6BAEcobici     006 - Parque Lezama  Avenida Martin Garcia, 295            -34.628526    -34.628526,-58.369758   1994BAEcobici           ICONIC   MALE
+  Total de filas: 6217004
+======================================================================
+ARCHIVO: recorridos-realizados-2024.zip
+  Archivos dentro del ZIP: ['badata_ecobici_recorridos_realizados_2024.csv']
+  Primera línea cruda: ﻿id_recorrido,duracion_recorrido,fecha_origen_recorrido,id_estacion_origen,nombre_estacion_origen,direccion_estacion_origen,long_estacion_origen,lat_estacion_origen,fecha_destino_recorrido,id_estacion_destino,nombre_estacion_destino,direccion_estacion_destino,long_estacion_destino,lat_estacion_desti
+  Separador detectado: ','
+  Columnas: ['id_recorrido', 'duracion_recorrido', 'fecha_origen_recorrido', 'id_estacion_origen', 'nombre_estacion_origen', 'direccion_estacion_origen', 'long_estacion_origen', 'lat_estacion_origen', 'fecha_destino_recorrido', 'id_estacion_destino', 'nombre_estacion_destino', 'direccion_estacion_destino', 'long_estacion_destino', 'lat_estacion_destino', 'id_usuario', 'modelo_bicicleta', 'genero']
+  id_recorrido duracion_recorrido fecha_origen_recorrido id_estacion_origen  nombre_estacion_origen direccion_estacion_origen long_estacion_origen lat_estacion_origen fecha_destino_recorrido id_estacion_destino nombre_estacion_destino                   direccion_estacion_destino long_estacion_destino lat_estacion_destino id_usuario modelo_bicicleta  genero
+0     20428222                568    2024-01-23 18:36:00                513     308 - SAN MARTIN II       Av. San Martín 5129  -58.490739000000005         -34.5971297     2024-01-23 18:45:28                 498            055 - HABANA  Gral. José Gervasio Artigas 4298 (y Habana)    -58.49495850000001          -34.5865976   992557.0              FIT    MALE
+1     20431744               1355    2024-01-23 22:41:20                460  133 - BEIRO Y SEGUROLA             Segurola 3194   -58.51193000000001            -34.6075     2024-01-23 23:03:55                 382          204 - Biarritz                                Biarritz 2403    -58.47725521899702   -34.60543081369964   320782.0              FIT  FEMALE
+2     20429936                  0    2024-01-23 20:06:22                467      328 - SARMIENTO II            Sarmiento 2037          -58.3958925         -34.6055135     2024-01-23 20:06:22                   6     006 - Parque Lezama                   Avenida Martin Garcia, 295            -58.369758           -34.628526   828678.0              FIT  FEMALE
+  Total de filas: 3559284
+======================================================================
+ARCHIVO: usuarios-ecobici-2016.csv
+  Primera línea cruda: id_usuario,genero_usuario,edad_usuario,fecha_alta,hora_alta
+  Separador detectado: ','
+  Columnas: ['id_usuario', 'genero_usuario', 'edad_usuario', 'fecha_alta', 'hora_alta']
+  id_usuario genero_usuario edad_usuario fecha_alta    hora_alta
+0     223858              M           41   01-01-16   3:45:19 AM
+1     223873              M           35   01-01-16  12:36:42 PM
+2     223874              M           47   01-01-16  12:45:44 PM
+  Total de filas: 39481
+======================================================================
+ARCHIVO: usuarios_ecobici_2019.csv
+  Primera línea cruda: "ID_usuario","genero_usuario","edad_usuario","fecha_alta","hora_alta"
+  Separador detectado: ','
+  Columnas: ['ID_usuario', 'genero_usuario', 'edad_usuario', 'fecha_alta', 'hora_alta']
+  ID_usuario genero_usuario edad_usuario  fecha_alta hora_alta
+0     627966          OTHER           36  2019-12-31  10:46:10
+1     628268           MALE           43  2019-12-31  18:54:57
+2     627943           MALE           47  2019-12-31  10:18:36
+  Total de filas: 83600
+======================================================================
+ARCHIVO: usuarios_ecobici_2024.csv
+  Primera línea cruda: ﻿id_usuario,genero_usuario,edad_usuario,fecha_alta,hora_alta
+  Separador detectado: ','
+  Columnas: ['id_usuario', 'genero_usuario', 'edad_usuario', 'fecha_alta', 'hora_alta']
+  id_usuario genero_usuario edad_usuario  fecha_alta hora_alta
+0    1094487          OTHER           35  2024-01-18  09:21:02
+1    1097128         FEMALE           21  2024-01-21  23:02:26
+2    1102901          OTHER           19  2024-01-29  19:33:32
+  Total de filas: 197077
