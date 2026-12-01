@@ -71,7 +71,7 @@ Los cinco reportes quedan en `data/gold/reportes/`:
 
 - Cobertura de los archivos: 2016 va del 2016-01-01 al 2016-12-26, 2019 empieza el 2019-02-17 y 2024 cubre todo el año. Por eso `viajes_por_mes.csv` no tiene enero de 2019; no se rellenan con cero los meses sin datos.
 - El top 10 de estaciones cambia de un año a otro. En 2019 y 2024 lidera `CONSTITUCIÓN`; en 2016 aparecen nombres anómalos del origen como `ERRONEA` y `KP1808000368`.
-- En `duracion_por_rango_y_genero.csv`, los viajes sin usuario conocido o con edad/género desconocidos (todo 2016 y una parte de 2019/2024) se agrupan en `DESCONOCIDO` / `DESCONOCIDO` para que el total del reporte coincida con `fact_viajes`. Son 6.650.991 viajes (64,8% del total).
+- En `duracion_por_rango_y_genero.csv`, los viajes sin usuario conocido o con edad y género desconocidos (todo 2016 y una parte de 2019/2024) se agrupan en `DESCONOCIDO` / `DESCONOCIDO` para que el total del reporte coincida con `fact_viajes`. Son 6.650.991 viajes (64,8% del total).
 
 ## Verificaciones
 
