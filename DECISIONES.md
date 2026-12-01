@@ -178,5 +178,5 @@ Son el 59,6% de todos los viajes, o el 62,7% de los que traen `id_usuario`. No s
 
 - **Cobertura:** 2016 va del 2016-01-01 al 2016-12-26; 2019 empieza el 2019-02-17 y termina el 2019-12-31; 2024 cubre todo el año. Por eso `viajes_por_mes.csv` tiene 35 filas (12 + 11 + 12) y no hay enero de 2019.
 - **Top 10 de estaciones:** cambia entre años. En 2019 y 2024 lidera `CONSTITUCIÓN`; en 2016 aparecen `ERRONEA` y `KP1808000368`, nombres anómalos que vienen del origen y se conservan porque la limpieza de silver solo normaliza espacios, mayúsculas y el código inicial.
-- **Viajes sin usuario:** 2016 no trae `id_usuario`; en 2019 y 2024 muchos ids de viaje no aparecen en los archivos de usuarios (que solo traen las altas de cada año). Son 6.120.635 viajes con id no encontrado, además de los 503.252 de 2016. No se considera un error.
-- **Género:** 2019 tiene 857 usuarios con género nulo; pasan a `DESCONOCIDO`. En 2016 y 2024 no hay nulos.
+- **Viajes sin usuario:** 2016 no trae `id_usuario`; en 2019 y 2024 muchos ids de usuario de los viajes no aparecen en los archivos de usuarios (que solo traen las altas de cada año). Son 6.120.635 viajes con id de usuario no encontrado, además de los 503.252 de 2016. No se considera un error.
+- **Género:** 2019 tiene 857 registros con género nulo; pasan a `DESCONOCIDO`. En 2016 y 2024 no hay nulos.

@@ -87,20 +87,6 @@ Los cinco reportes quedan en `data/gold/reportes/`:
 
 No forman parte del pipeline; se ejecutan aparte.
 
-## Cómo preparar la entrega
-
-El enunciado pide no incluir los datos pesados: `data/raw/`, `data/bronze/`, `data/silver/` ni los Parquet de `data/gold/`. Solo se entregan los cinco CSV de `data/gold/reportes/`.
-
-Si se entrega como ZIP, desde la carpeta del proyecto:
-
-```bash
-zip -r ecobici-pipeline.zip . \
-  -x "data/raw/*" "data/bronze/*" "data/silver/*" "data/gold/*.parquet" \
-     ".venv/*" "__pycache__/*" "*/__pycache__/*" ".DS_Store" "*/.DS_Store"
-```
-
-Si se entrega como repositorio, `.gitignore` ya excluye esas carpetas y archivos.
-
 ## Decisiones
 
 Las diferencias entre los archivos de cada año, el mapeo de columnas y todas las decisiones tomadas, con su justificación, están en `DECISIONES.md`.
